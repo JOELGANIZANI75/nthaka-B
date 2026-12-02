@@ -1,0 +1,183 @@
+{
+  "crop_classes": [
+    "banana",
+    "beans",
+    "bell_pepper",
+    "blackgram",
+    "cabbage",
+    "cassava",
+    "chickpea",
+    "chili",
+    "coconut",
+    "coffee",
+    "cotton",
+    "cowpea",
+    "cucumber",
+    "eggplant",
+    "groundnuts",
+    "guava",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "millet",
+    "mungbean",
+    "muskmelon",
+    "okra",
+    "onion",
+    "orange",
+    "papaya",
+    "peas",
+    "pigeonpeas",
+    "potato",
+    "pumpkin",
+    "rice",
+    "sesame",
+    "sorghum",
+    "soybean",
+    "sugarcane",
+    "sunflower",
+    "sweetpotato",
+    "tobacco",
+    "tomato",
+    "watermelon"
+  ],
+  "fert_classes": [
+    "Balanced Npk Fertilizer",
+    "Compost",
+    "Dap",
+    "General Purpose Fertilizer",
+    "Gypsum",
+    "Lime",
+    "Muriate Of Potash",
+    "Organic Fertilizer",
+    "Urea",
+    "Water Retaining Fertilizer"
+  ],
+  "soil_types": [
+    "Acidic Soil",
+    "Alkaline Soil",
+    "Loamy Soil",
+    "Neutral Soil",
+    "Peaty Soil"
+  ],
+  "crop_types_fert": [
+    "Adzuki Beans",
+    "Apple",
+    "Banana",
+    "Black Gram",
+    "Chickpea",
+    "Cotton",
+    "Grapes",
+    "Ground Nut",
+    "Kidney Beans",
+    "Lentil",
+    "Maize",
+    "Mango",
+    "Millet",
+    "Moth Beans",
+    "Mung Bean",
+    "Muskmelon",
+    "Orange",
+    "Papaya",
+    "Peas",
+    "Pigeon Peas",
+    "Pomegranate",
+    "Rice",
+    "Sugarcane",
+    "Tobacco",
+    "Watermelon",
+    "Wheat"
+  ],
+  "crop_model_name": "Random Forest",
+  "fert_model_name": "Random Forest",
+  "crop_features": [
+    "n",
+    "p",
+    "k",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "fert_features": [
+    "Temperature",
+    "Moisture",
+    "Rainfall",
+    "PH",
+    "Nitrogen",
+    "Phosphorous",
+    "Potassium",
+    "Soil_enc",
+    "Crop_enc"
+  ],
+  "fert_required_features": [
+    "Temperature",
+    "Moisture",
+    "Rainfall",
+    "PH",
+    "Nitrogen",
+    "Phosphorous",
+    "Potassium"
+  ],
+  "fert_optional_features": [
+    "Soil",
+    "Crop"
+  ],
+  "fert_soil_fallback": 0,
+  "fert_crop_fallback": 11,
+  "fert_soil_fallback_name": "Acidic Soil",
+  "fert_crop_fallback_name": "Mango",
+  "compression": "('lzma', 3)",
+  "datasets_used": {
+    "A": "Crop_recommendation.csv (2200 rows, 22 classes)",
+    "B": "crop_recommendation_dataset.csv (30530 rows, 80 classes)",
+    "C": "Crop_Recm_Data.csv (10470 rows, 22 classes)",
+    "D": "Synthetic (900 rows, 9 Malawi crops, weighted 2\u00d7)",
+    "fert": "fertlizer_recommendation_dataset.csv (5410 rows, 10 classes)"
+  },
+  "crop_model_results": {
+    "Logistic Regression": {
+      "f1": 59.64,
+      "acc": 61.47,
+      "cv": 50.51
+    },
+    "Decision Tree": {
+      "f1": 91.07,
+      "acc": 91.08,
+      "cv": 75.58
+    },
+    "Random Forest": {
+      "f1": 92.53,
+      "acc": 92.38,
+      "cv": 79.49
+    },
+    "Gradient Boosting": {
+      "f1": 92.78,
+      "acc": 92.75,
+      "cv": 79.21
+    }
+  },
+  "fert_model_results": {
+    "Logistic Regression": {
+      "f1": 72.12,
+      "acc": 75.51,
+      "cv": 71.99
+    },
+    "Decision Tree": {
+      "f1": 83.02,
+      "acc": 82.99,
+      "cv": 81.31
+    },
+    "Random Forest": {
+      "f1": 84.95,
+      "acc": 86.51,
+      "cv": 83.9
+    },
+    "Gradient Boosting": {
+      "f1": 84.18,
+      "acc": 85.3,
+      "cv": 83.13
+    }
+  }
+}
