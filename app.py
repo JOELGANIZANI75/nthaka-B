@@ -107,6 +107,7 @@ def create_app(config_object=Config) -> Flask:
             "https://nthaka-guide.vercel.app",
             "http://localhost:3000",
             "http://localhost:5173",
+            "https://nthaka-f.vercel.app",
         ],
         supports_credentials=True,
         allow_headers=["Content-Type", "Authorization", "X-Requested-With"],
